@@ -1,0 +1,6 @@
+{
+  "name": "Vellum",
+  "description": "An open archival digital library uniting free public-domain novels, classics, poetry, and audiobooks across Project Gutenberg, Internet Archive, Open Library, LibriVox, and PoetryDB.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
